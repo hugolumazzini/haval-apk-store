@@ -26,13 +26,13 @@
     {
       "packageName": "br.com.hugolumazzini.havaltrip",
       "name": "Haval Trip",
-      "description": "Computador de bordo multi-trip para Haval H6. v1.0.39: revisão de estabilidade — Zerar volta a zerar, painel mais leve e atualização mais segura.",
+      "description": "Computador de bordo multi-trip para Haval H6. v1.0.40: despedida com fundo preto, espaço para a barra do AutoPanel e botão Voltar no diagnóstico.",
       "category": "Sistema",
-      "versionName": "1.0.39",
-      "versionCode": 81,
-      "sizeBytes": 8175415,
-      "apkUrl": "https://github.com/hugolumazzini/haval-trip/releases/download/v1.0.39/app-release.apk",
-      "sha256": "26589925bce9d2d1aba4fe4d70b3ef5df4d2a364971dcc09be8571838a4040a3"
+      "versionName": "1.0.40",
+      "versionCode": 82,
+      "sizeBytes": 8175411,
+      "apkUrl": "https://github.com/hugolumazzini/haval-trip/releases/download/v1.0.40/app-release.apk",
+      "sha256": "c3ce375a16ddfe8047aa5995e4101fe0f886dc316eafd45f8620b55b4e1a1ee2"
     },
     {
       "packageName": "dev.leonardovin.havalbottombar",
