@@ -61,11 +61,11 @@
       "name": "Haval Climate Control",
       "description": "Controle da climatização pela tela da central.",
       "category": "Conforto",
-      "versionName": "1.33.1",
-      "versionCode": 82,
-      "sizeBytes": 27696540,
-      "apkUrl": "https://github.com/rocamoras/haval-climate-control/releases/download/v1.33.1/app-release.apk",
-      "sha256": "59d46e0b1420cfd3f0b8c1504b2ea554bd8dffb936616ba225ab4fdfa743191f"
+      "versionName": "1.34.7",
+      "versionCode": 90,
+      "sizeBytes": 27697160,
+      "apkUrl": "https://github.com/rocamoras/haval-climate-control/releases/download/v1.34.7/app-release.apk",
+      "sha256": "a55edb2fde796cd76074e88c76df6670d78f9b4ce7d45c088a142b54de73ef85"
     },
     {
       "packageName": "com.waze",
