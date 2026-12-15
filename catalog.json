@@ -39,11 +39,11 @@
       "name": "AutoPanel",
       "description": "Barra de atalhos fixa na parte de baixo da tela, sobreposta à interface da central.",
       "category": "Interface",
-      "versionName": "v1.20.1",
-      "versionCode": 2865,
-      "sizeBytes": 34943045,
-      "apkUrl": "https://github.com/leonardovin/shizuku-bottom-bar-releases/releases/download/v1.20.1/haval-bottom-bar-v1.20.1.apk",
-      "sha256": "076ba1d055ece4734e8ed948c520cb1b855e1f96afe4566d5391759b373a2775"
+      "versionName": "v1.24.0",
+      "versionCode": 1240000,
+      "sizeBytes": 54817592,
+      "apkUrl": "https://github.com/leonardovin/shizuku-bottom-bar-releases/releases/download/v1.24.0/haval-bottom-bar-v1.24.0.apk",
+      "sha256": "fe4c9592d9e5a059088aca918a2c40bc2d7f95b8d6a09501b83c5410b5d5926d"
     },
     {
       "packageName": "br.com.redesurftank.havalradio",
