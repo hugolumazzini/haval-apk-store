@@ -14,7 +14,18 @@
     },
     {
       "packageName": "br.com.redesurftank.havalshisuku",
-      "name": "Impulse (preview 93)",
+      "name": "Impulse",
+      "description": "Ajustes avançados da central e do veículo.",
+      "category": "Sistema",
+      "versionName": "1.0.0.89",
+      "versionCode": 90,
+      "sizeBytes": 60839681,
+      "apkUrl": "https://github.com/bobaoapae/haval-app-tool-multimidia/releases/download/v1.0.0.89/app-release.apk",
+      "sha256": "6ace64537a0aba904122c81b5cb0e7f62d9d538da4839c8c30f71cc7d17d088c"
+    },
+    {
+      "packageName": "br.com.redesurftank.havalshisuku",
+      "name": "Impulse (preview)",
       "description": "Ajustes avançados da central e do veículo. Versão de teste (preview): pode ter falhas.",
       "category": "Sistema",
       "versionName": "1.0.0.93-preview",
@@ -66,6 +77,17 @@
       "sizeBytes": 27697160,
       "apkUrl": "https://github.com/rocamoras/haval-climate-control/releases/download/v1.34.7/app-release.apk",
       "sha256": "a55edb2fde796cd76074e88c76df6670d78f9b4ce7d45c088a142b54de73ef85"
+    },
+    {
+      "packageName": "br.com.redesurftank.havalclimatecontrol",
+      "name": "Haval Climate Control (preview)",
+      "description": "Controle da climatização pela tela da central. Versão de teste (preview): pode ter falhas.",
+      "category": "Conforto",
+      "versionName": "1.35.0-preview.2",
+      "versionCode": 91,
+      "sizeBytes": 27717404,
+      "apkUrl": "https://github.com/rocamoras/haval-climate-control/releases/download/v1.35.0-preview.2/app-release.apk",
+      "sha256": "b41ce5c80b358c948fcedbd801edca0ac001f652b1e5da47d83d124519bc0fcb"
     },
     {
       "packageName": "com.waze",
